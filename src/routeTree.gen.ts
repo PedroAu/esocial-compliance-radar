@@ -10,33 +10,90 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as PoliticaDePrivacidadeRouteImport } from './routes/politica-de-privacidade'
+import { Route as RaioXEsocialEmpresasRouteImport } from './routes/raio-x-esocial-empresas'
+import { Route as RaioXEsocialSetorPublicoRouteImport } from './routes/raio-x-esocial-setor-publico'
+import { Route as TermosDeUsoRouteImport } from './routes/termos-de-uso'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PoliticaDePrivacidadeRoute = PoliticaDePrivacidadeRouteImport.update({
+  id: '/politica-de-privacidade',
+  path: '/politica-de-privacidade',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RaioXEsocialEmpresasRoute = RaioXEsocialEmpresasRouteImport.update({
+  id: '/raio-x-esocial-empresas',
+  path: '/raio-x-esocial-empresas',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RaioXEsocialSetorPublicoRoute =
+  RaioXEsocialSetorPublicoRouteImport.update({
+    id: '/raio-x-esocial-setor-publico',
+    path: '/raio-x-esocial-setor-publico',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TermosDeUsoRoute = TermosDeUsoRouteImport.update({
+  id: '/termos-de-uso',
+  path: '/termos-de-uso',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/politica-de-privacidade': typeof PoliticaDePrivacidadeRoute
+  '/raio-x-esocial-empresas': typeof RaioXEsocialEmpresasRoute
+  '/raio-x-esocial-setor-publico': typeof RaioXEsocialSetorPublicoRoute
+  '/termos-de-uso': typeof TermosDeUsoRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/politica-de-privacidade': typeof PoliticaDePrivacidadeRoute
+  '/raio-x-esocial-empresas': typeof RaioXEsocialEmpresasRoute
+  '/raio-x-esocial-setor-publico': typeof RaioXEsocialSetorPublicoRoute
+  '/termos-de-uso': typeof TermosDeUsoRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/politica-de-privacidade': typeof PoliticaDePrivacidadeRoute
+  '/raio-x-esocial-empresas': typeof RaioXEsocialEmpresasRoute
+  '/raio-x-esocial-setor-publico': typeof RaioXEsocialSetorPublicoRoute
+  '/termos-de-uso': typeof TermosDeUsoRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/politica-de-privacidade'
+    | '/raio-x-esocial-empresas'
+    | '/raio-x-esocial-setor-publico'
+    | '/termos-de-uso'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/politica-de-privacidade'
+    | '/raio-x-esocial-empresas'
+    | '/raio-x-esocial-setor-publico'
+    | '/termos-de-uso'
+  id:
+    | '__root__'
+    | '/'
+    | '/politica-de-privacidade'
+    | '/raio-x-esocial-empresas'
+    | '/raio-x-esocial-setor-publico'
+    | '/termos-de-uso'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  PoliticaDePrivacidadeRoute: typeof PoliticaDePrivacidadeRoute
+  RaioXEsocialEmpresasRoute: typeof RaioXEsocialEmpresasRoute
+  RaioXEsocialSetorPublicoRoute: typeof RaioXEsocialSetorPublicoRoute
+  TermosDeUsoRoute: typeof TermosDeUsoRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +105,43 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/politica-de-privacidade': {
+      id: '/politica-de-privacidade'
+      path: '/politica-de-privacidade'
+      fullPath: '/politica-de-privacidade'
+      preLoaderRoute: typeof PoliticaDePrivacidadeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/raio-x-esocial-empresas': {
+      id: '/raio-x-esocial-empresas'
+      path: '/raio-x-esocial-empresas'
+      fullPath: '/raio-x-esocial-empresas'
+      preLoaderRoute: typeof RaioXEsocialEmpresasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/raio-x-esocial-setor-publico': {
+      id: '/raio-x-esocial-setor-publico'
+      path: '/raio-x-esocial-setor-publico'
+      fullPath: '/raio-x-esocial-setor-publico'
+      preLoaderRoute: typeof RaioXEsocialSetorPublicoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/termos-de-uso': {
+      id: '/termos-de-uso'
+      path: '/termos-de-uso'
+      fullPath: '/termos-de-uso'
+      preLoaderRoute: typeof TermosDeUsoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  PoliticaDePrivacidadeRoute: PoliticaDePrivacidadeRoute,
+  RaioXEsocialEmpresasRoute: RaioXEsocialEmpresasRoute,
+  RaioXEsocialSetorPublicoRoute: RaioXEsocialSetorPublicoRoute,
+  TermosDeUsoRoute: TermosDeUsoRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

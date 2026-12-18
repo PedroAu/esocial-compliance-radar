@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep the two audience content modules independent and render them with shared landing components to preserve brand consistency without mixing audiences.
+- Use server functions with validated input and private Cloud storage for commercial submissions; public visitors never read leads.
+- Keep analytics payloads separate from contact data; enable external tags only after explicit configuration and authorization.
