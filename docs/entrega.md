@@ -17,11 +17,11 @@ URL ?variante=A (padrão) ou ?variante=B permite comparar título de origem vs f
 
 ## Acessibilidade e performance
 Um H1 por página, links de salto, landmarks, foco visível, labels, erros textuais, accordion e modal Radix com teclado e foco, alvos de toque, redução de movimento. Foto e logo WebP via CDN; dimensões explícitas e foto abaixo da dobra lazy. Fontes locais. Sem vídeo, scripts publicitários ou animações contínuas. Metas LCP ≤2,5 s, INP ≤200 ms, CLS ≤0,1 e Lighthouse >90 não são resultados medidos: exigem medição em produção e conexão representativa.
-Metadados independentes, canonical relativo e robots aberto. Sitemap aguarda URL pública real; não usa URL temporária de projeto. Dados estruturados comerciais aguardam dados institucionais e endereço público aprovados.
+Metadados independentes, canonical relativo e robots aberto. Sitemap aguarda URL pública real; não usa URL temporária de projeto. Dados estruturados Service descrevem apenas produto, organização e preço real, sem avaliações ou resultados.
 
 ## Materiais utilizados e pendências de aprovação
 Foto profissional e logo fornecidos; currículo fundamenta formação, experiência, OAB e contato. Guia interno apenas fundamenta oferta; não é publicado, não inclui custos ou margens.
-Antes de publicar: validar autorização comercial de nome/foto e disponibilidade da especialista; confirmar contato institucional, dados completos da empresa e responsável por privacidade; aprovar retenção, política de privacidade e termos; autorizar nomes de instituições antes de exibi-los; definir domínio público para sitemap e dados estruturados; fornecer identificadores GA4/GTM, CRM e ferramenta de testes quando autorizados. Nenhum depoimento, selo, cliente do Raio-X ou resultado foi inventado.
+Antes de publicar: validar autorização comercial de nome/foto e disponibilidade da especialista; confirmar contato institucional, dados completos da empresa e responsável por privacidade; aprovar retenção, política de privacidade e termos; autorizar nomes de instituições antes de exibi-los; definir domínio público para sitemap e canonical absoluto; fornecer identificadores GA4/GTM, CRM e ferramenta de testes quando autorizados. Nenhum depoimento, selo, cliente do Raio-X ou resultado foi inventado.
 
 ## Autoavaliação heurística (não mede conversão)
 Proposta de valor 9; primeira dobra 9; diferenciação 9; credibilidade 8 (sem referências não autorizadas); hierarquia 9; sofisticação 9; tangibilidade 9; investimento 10; objeções 9; conversão 9; responsividade 9; acessibilidade 8 (sem auditoria especializada completa); performance 8 (sem Lighthouse em produção); consistência 9; fidelidade comercial 10.

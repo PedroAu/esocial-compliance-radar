@@ -1,8 +1,8 @@
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
-@import "@fontsource-variable/manrope";
-@import "@fontsource-variable/inter";
+@font-face{font-family:"Inter Variable";font-style:normal;font-weight:100 900;font-display:swap;src:url("/__l5e/assets-v1/256ee2a4-257a-44f6-bee1-1a657d14d66a/inter-latin.woff2") format("woff2");}
+@font-face{font-family:"Manrope Variable";font-style:normal;font-weight:100 900;font-display:swap;src:url("/__l5e/assets-v1/605e2a35-923e-4d47-923b-857d598c80e2/manrope-latin.woff2") format("woff2");}
 @custom-variant dark (&:is(.dark *));
 @theme inline {
  --font-sans: 'Inter Variable', sans-serif; --font-heading: 'Manrope Variable',sans-serif;
@@ -18,3 +18,7 @@
 /* Grid items must shrink below intrinsic document/table widths on small screens. */
 .split>*,hero-grid>*,.deliverable-grid>*,.form-section-grid>*,.faq-grid>*{min-width:0}
 .deliverable-list>div>div{min-width:0}
+/* Reading copy stays comfortable at laptop and desktop sizes. */
+@media(min-width:641px){.hero-copy>p{font-size:16px}.pain-grid p,.process-node p,.case-line p,.authority-copy>p,.scope-panel .included-list li{font-size:15px}.deliverable-list p,.faq-answer{font-size:14px}.credibility p{font-size:12px}}
+.footer a{min-height:28px}
+@media(max-width:640px){.footer a{min-height:44px}.hero h1{font-size:36px}}
